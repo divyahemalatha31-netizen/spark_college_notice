@@ -1,0 +1,68 @@
+================================================================
+  INSTRUCTIONS FOR THE NEW POWERSHELL WINDOW
+================================================================
+
+I've opened a FRESH PowerShell window for you.
+
+IN THAT NEW WINDOW, copy and paste these commands:
+
+================================================================
+COMMANDS TO RUN (Copy these):
+================================================================
+
+cd "C:\Users\Latitude 7490\Desktop\spark"
+.\START-SPARK.bat
+
+================================================================
+THAT'S IT! Just 2 lines!
+================================================================
+
+The script will automatically:
+✅ Install backend packages
+✅ Install frontend packages  
+✅ Start backend (localhost:5000)
+✅ Start frontend (localhost:3000)
+✅ Open browser
+
+================================================================
+WHAT YOU'LL SEE:
+================================================================
+
+[OK] Node.js detected!
+v20.x.x
+
+[1/2] Installing backend packages...
+[OK] Backend packages installed!
+
+[2/2] Installing frontend packages...
+[OK] Frontend packages installed!
+
+Backend API:  http://localhost:5000
+Frontend App: http://localhost:3000
+
+Opening browser in 3 seconds...
+
+✨ Server is running on port 5000
+➜  Local: http://localhost:3000/
+
+================================================================
+YOUR LOCALHOST LINKS:
+================================================================
+
+Main App:  http://localhost:3000
+API:       http://localhost:5000
+
+================================================================
+IF SCRIPT DOESN'T WORK, USE MANUAL COMMANDS:
+================================================================
+
+cd "C:\Users\Latitude 7490\Desktop\spark"
+npm install
+cd client
+npm install
+cd ..
+npm run dev
+
+================================================================
+TIME: 2-3 minutes first time, then browser opens!
+================================================================

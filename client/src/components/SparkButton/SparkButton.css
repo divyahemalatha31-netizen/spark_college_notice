@@ -1,0 +1,117 @@
+.spark-button {
+  position: relative;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  z-index: 1;
+}
+
+.spark-button__icon {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+}
+
+.spark-button__text {
+  position: relative;
+  z-index: 2;
+}
+
+.spark-button__glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+  z-index: 0;
+}
+
+.spark-button:hover .spark-button__glow {
+  width: 300px;
+  height: 300px;
+}
+
+.spark-button:active {
+  transform: scale(0.95);
+}
+
+.spark-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Primary Variant */
+.spark-button--primary {
+  background: linear-gradient(135deg, var(--spark-primary), var(--spark-secondary));
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 107, 53, 0.4);
+}
+
+.spark-button--primary:hover {
+  box-shadow: 0 6px 25px rgba(255, 107, 53, 0.6);
+  transform: translateY(-2px);
+}
+
+/* Secondary Variant */
+.spark-button--secondary {
+  background: linear-gradient(135deg, var(--spark-blue), var(--spark-purple));
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 212, 255, 0.4);
+}
+
+.spark-button--secondary:hover {
+  box-shadow: 0 6px 25px rgba(0, 212, 255, 0.6);
+  transform: translateY(-2px);
+}
+
+/* Success Variant */
+.spark-button--success {
+  background: linear-gradient(135deg, #06ffa5, #00d4ff);
+  color: #0a0e27;
+  box-shadow: 0 4px 15px rgba(6, 255, 165, 0.4);
+}
+
+.spark-button--success:hover {
+  box-shadow: 0 6px 25px rgba(6, 255, 165, 0.6);
+  transform: translateY(-2px);
+}
+
+/* Danger Variant */
+.spark-button--danger {
+  background: linear-gradient(135deg, #ff006e, #ff6b35);
+  color: white;
+  box-shadow: 0 4px 15px rgba(255, 0, 110, 0.4);
+}
+
+.spark-button--danger:hover {
+  box-shadow: 0 6px 25px rgba(255, 0, 110, 0.6);
+  transform: translateY(-2px);
+}
+
+/* Outline Variant */
+.spark-button--outline {
+  background: transparent;
+  color: var(--spark-primary);
+  border: 2px solid var(--spark-primary);
+  box-shadow: 0 0 15px rgba(255, 107, 53, 0.3);
+}
+
+.spark-button--outline:hover {
+  background: var(--spark-primary);
+  color: white;
+  box-shadow: 0 0 25px rgba(255, 107, 53, 0.5);
+}
